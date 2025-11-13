@@ -1,8 +1,9 @@
 # 📊 E-Commerce Sales Dashboard – Data Visualization Project
 
 This project builds an interactive data visualization dashboard using **Google Looker Studio** to analyze 2023 e-commerce performance including sales, customers, product categories, and geographic patterns.
-https://lookerstudio.google.com/u/0/reporting/d3fc7506-937d-411a-91d4-5718ada0beda
 ---
+## 🔗 Link Access
+https://lookerstudio.google.com/u/0/reporting/d3fc7506-937d-411a-91d4-5718ada0beda
 
 ## 🎯 Objective
 - Visualize key e-commerce KPIs and trends for 2023.
@@ -12,19 +13,38 @@ https://lookerstudio.google.com/u/0/reporting/d3fc7506-937d-411a-91d4-5718ada0be
 ---
 
 ## 📂 Dataset Description
-The dataset contains:
-- Order details
-- Product information
-- Customer segments
-- Transaction dates
-- Country and category attributes
+**Order Information**
+- **Order Id** — Unique identifier for each transaction.  
+- **Order Date** — Date when the order was placed.  
+- **Ship Date** — Date when the order was shipped.  
+- **Aging** — Number of days between Order Date and Ship Date.  
+- **Ship Mode** — Shipping method used (e.g., Standard Class, Second Class).
 
-Includes metrics such as:
-- Total Sales
-- Number of Transactions
-- Unique Customers
-- Product Categories
-- Customer Segments
+**Product Information**
+- **Product Category** — High-level product category (e.g., Technology, Furniture).  
+- **Product** — Name of the specific product purchased.
+
+**Sales Metrics**
+- **Sales** — Total revenue generated from the order.  
+- **Quantity** — Number of units purchased.  
+- **Discount** — Discount rate applied to the order.  
+- **Profit** — Net profit earned after costs.  
+- **Shipping Cost** — Cost associated with delivering the order.
+
+**Customer Information**
+- **Customer ID** — Unique identifier for the customer.  
+- **Customer Name** — Name of the customer.  
+- **Segment** — Market segment (e.g., Consumer, Corporate, Home Office).
+
+**Geographic Information**
+- **City** — Customer’s city.  
+- **State** — Customer’s state.  
+- **Country** — Customer’s country.  
+- **Region** — Geographic region associated with the order.
+
+**Time Feature**
+- **Months** — Extracted month value from Order Date for time-series trend analysis.
+
 
 ---
 
